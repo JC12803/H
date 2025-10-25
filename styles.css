@@ -1,0 +1,107 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+
+#hero {
+    background-image: url("images/downtown-lexington-skyline.jpg");
+    background-size: cover; 
+    background-position: center; 
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-text {
+    border: none;
+    color: #F1FAEE; 
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    background-color: #219ebc; 
+    border-radius: 10px;
+    padding: 3px 8px; 
+    text-shadow: 0 0 2px black;
+}
+
+#img-caption {
+    width: 300px;
+    font-size: 15px; 
+    background-color: #023047; 
+}
+
+#activities-section {
+    background-color: #8ecae6;
+    display: flex;
+    flex-direction: column;
+    color: #023047;
+}
+
+#activities-title {
+    font-size: 24px;
+    margin-bottom: 54px;
+}
+
+#activities {
+    display: flex;
+    justify-content: space-around;
+}
+
+.activity-box {
+    width: 200px;
+    font-size: 16px;
+    margin: -30px 20px 38px 20px;
+}
+
+.activity-header {
+    display: block;
+    margin: 22px auto
+}
+
+.activity-par {
+    display: block;
+    height: 55px; 
+}
+.activity-img {
+    border: none;
+    display: block;
+    margin: auto auto;
+    border-radius: 50%; 
+    width: 100px;
+    height: 100px;
+}
+
+#card {
+    border: none;
+    background-color: #ffb703;
+    color: #023047;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    margin: 50px 160px;
+    border-bottom: 4px solid #fb8500;
+}
+
+#guide-img {
+    padding: 10px;
+}
+
+#card-text {
+    display: block;
+}
+
+body {
+    margin: 0;
+    text-align: center;
+}
+
+img {
+    width: 100px;
+}
